@@ -1,59 +1,279 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# ✨ Todo List - Neo Brutalism Style
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="https://img.shields.io/badge/Laravel-12-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 12">
+  <img src="https://img.shields.io/badge/Livewire-3.7-4E56A6?style=for-the-badge&logo=livewire&logoColor=white" alt="Livewire 3.7">
+  <img src="https://img.shields.io/badge/TailwindCSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.2+">
 </p>
 
-## About Laravel
+<p align="center">
+  <strong>Modern Todo List Application dengan Real-time Updates & Smooth Neo-Brutalism Design</strong>
+</p>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 🎯 Tentang Project
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+**Todo List Neo Brutalism** adalah aplikasi manajemen tugas modern yang dibangun dengan **Laravel Livewire** tanpa menggunakan database. Semua data tersimpan di memory menggunakan public properties Livewire, membuat aplikasi ini super cepat dan reaktif!
 
-## Learning Laravel
+Design terinspirasi dari **Neo-Brutalism** dengan sentuhan **smooth & modern** - kombinasi sempurna antara bold typography, vibrant colors, thick borders, dengan rounded corners dan soft shadows.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## ✨ Fitur Utama
 
-## Laravel Sponsors
+### 🔥 Core Features
+- ✅ **CRUD Operations** - Create, Read, Update, Delete todos
+- ⚡ **Real-time Validation** - Validasi langsung saat mengetik
+- 🔍 **Smart Filtering** - Filter berdasarkan status (Semua, Aktif, Selesai)
+- 📊 **Stats Dashboard** - Statistik todo real-time
+- 🎨 **Smooth Neo-Brutalism UI** - Design modern yang eye-catching
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### 🎉 Special Features
+- 🎊 **Custom Delete Modal** - Konfirmasi hapus dengan preview todo
+- 💐 **Appreciation Modal** - Pesan apresiasi saat menyelesaikan todo
+- 💬 **Random Motivational Quotes** - 5 kutipan motivasi berbeda
+- ✓ **Custom Checkbox** - Checkbox dengan animasi smooth
+- 🎭 **Character Counter** - Counter real-time untuk title & description
 
-### Premium Partners
+### 🎨 Design Highlights
+- 🌈 **Smooth Color Palette** - Pastel gradients yang menenangkan
+- 🔲 **Rounded Corners** - 12px border-radius untuk soft look
+- 🌑 **Soft Shadows** - Box shadow dengan rgba untuk subtle depth
+- ⚡ **Spring Animations** - Cubic-bezier bounce effects
+- 📱 **Fully Responsive** - Mobile-first design
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+---
 
-## Contributing
+## 🛠️ Tech Stack
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Technology | Version | Purpose |
+|------------|---------|---------|
+| **Laravel** | 12.x | PHP Framework |
+| **Livewire** | 3.7 | Full-stack reactive framework |
+| **Tailwind CSS** | 3.x | Via CDN untuk utility-first CSS |
+| **Space Grotesk** | - | Google Fonts typography |
+| **PHP** | 8.2+ | Backend language |
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## 📦 Instalasi
 
-## Security Vulnerabilities
+### Requirements
+- PHP >= 8.2
+- Composer
+- Node.js & NPM (optional)
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### Steps
 
-## License
+1. **Clone repository**
+```bash
+git clone https://github.com/rzf0x/ngajar.git
+cd ngajar
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+2. **Install dependencies**
+```bash
+composer install
+```
+
+3. **Setup environment**
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+4. **Jalankan development server**
+```bash
+php artisan serve
+```
+
+5. **Akses aplikasi**
+```
+http://localhost:8000/todos
+```
+
+🎉 **Done!** Aplikasi siap digunakan!
+
+---
+
+## 🚀 Cara Penggunaan
+
+### 1. Tambah Todo Baru
+- Isi **Judul** (minimal 3 karakter)
+- Isi **Deskripsi** (opsional)
+- Klik tombol **"➕ Tambah Todo"**
+
+### 2. Edit Todo
+- Klik tombol **✏️** pada todo yang ingin diedit
+- Form akan terisi otomatis
+- Ubah data dan klik **"💾 Perbarui Todo"**
+
+### 3. Selesaikan Todo
+- Klik **checkbox** di samping todo
+- **Appreciation modal** akan muncul dengan pesan selamat! 🎉
+- Klik **"😊 Terima Kasih!"** untuk menutup modal
+
+### 4. Filter Todo
+- **📋 Semua** - Tampilkan semua todo
+- **⚡ Aktif** - Hanya todo yang belum selesai
+- **✅ Selesai** - Hanya todo yang sudah selesai
+
+### 5. Hapus Todo
+- Klik tombol **🗑️**
+- **Custom modal** akan muncul dengan preview todo
+- Klik **"Ya, Hapus!"** untuk konfirmasi atau **"Batal"** untuk membatalkan
+
+---
+
+## 📁 Struktur Project
+
+```
+ngajar/
+├── app/
+│   ├── Livewire/
+│   │   └── TodoList.php          # Component utama Todo List
+│   └── Models/
+│       └── Todo.php              # Model (tidak digunakan, tanpa DB)
+├── resources/
+│   └── views/
+│       ├── components/
+│       │   └── layouts/
+│       │       └── app.blade.php # Layout dengan Neo-brutalism CSS
+│       └── livewire/
+│           └── todo-list.blade.php # View Todo List
+├── routes/
+│   └── web.php                   # Route definitions
+└── .env                          # Environment config (SESSION_DRIVER=file)
+```
+
+---
+
+## 🎨 Design System
+
+### Color Palette
+```css
+Background:     from-blue-50 via-indigo-50 to-purple-50
+Form:           from-amber-200 to-yellow-300
+Primary Button: from-pink-400 to-rose-400
+Edit Button:    from-sky-400 to-blue-500
+Delete Button:  from-rose-400 to-red-500
+Success Modal:  from-emerald-100 via-green-100 to-teal-100
+Borders:        rgba(0, 0, 0, 0.75)
+```
+
+### Typography
+- **Font Family**: Space Grotesk
+- **Weights**: 400, 500, 700, 900
+- **Headings**: Font-black (900) + UPPERCASE
+
+### Spacing & Borders
+- **Border Radius**: 12px (`.smooth-rounded`)
+- **Border Width**: 3px (`.smooth-border`)
+- **Box Shadow**: 6px 6px 0px rgba(0, 0, 0, 0.8)
+
+---
+
+## 💡 Fitur Teknis
+
+### In-Memory Storage
+Todo disimpan di **Livewire public properties**, bukan database:
+```php
+public $todos = [];
+```
+
+### Real-time Validation
+Menggunakan `wire:model.blur` dengan custom validation rules:
+```php
+protected function rules()
+{
+    return [
+        'title' => 'required|min:3|max:255',
+        'description' => 'nullable|max:500',
+    ];
+}
+```
+
+### Modal System
+Dua jenis modal custom:
+1. **Delete Confirmation Modal** - Dengan preview todo
+2. **Appreciation Modal** - Dengan random motivational quotes
+
+### Animations
+```css
+/* Spring-like bounce effect */
+transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+/* Modal fade in + slide in */
+@keyframes modalSlideIn {
+    from { transform: translate(-50%, -60%); opacity: 0; }
+    to { transform: translate(-50%, -50%); opacity: 1; }
+}
+```
+
+---
+
+## ⚠️ Catatan Penting
+
+### Data Persistence
+- ⚠️ **Data TIDAK persisten** - Data akan hilang saat refresh halaman
+- Data tersimpan di memory Livewire component
+- Cocok untuk demo & prototype
+
+### Untuk Production
+Jika ingin data persisten, Anda bisa:
+1. **Gunakan database** - Uncomment migration & model
+2. **Gunakan session storage** - Simpan di session
+3. **Gunakan LocalStorage** - Via Alpine.js + Livewire
+
+---
+
+## 🎯 Browser Support
+
+- ✅ Chrome (Latest)
+- ✅ Firefox (Latest)
+- ✅ Safari (Latest)
+- ✅ Edge (Latest)
+- ✅ Mobile browsers
+
+---
+
+## 📝 License
+
+This project is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+---
+
+## 👨‍💻 Author
+
+**Made with ❤️ by Rizky**
+
+- GitHub: [@rzf0x](https://github.com/rzf0x)
+- Project: [ngajar](https://github.com/rzf0x/ngajar)
+
+---
+
+## 🙏 Acknowledgments
+
+- **Laravel Team** - Amazing PHP framework
+- **Livewire Team** - Reactive components made easy
+- **Tailwind CSS** - Utility-first CSS framework
+- **Space Grotesk Font** - Beautiful typography
+- **Neo-Brutalism Design** - Bold & modern aesthetic
+
+---
+
+## 📸 Screenshots
+
+> 🎨 **Coming soon!** Screenshots will be added here.
+
+---
+
+<p align="center">
+  <strong>⭐ Star this repo if you find it useful!</strong>
+</p>
+
+<p align="center">
+  Made with ❤️ using Laravel Livewire & Neo-Brutalism Design
+</p>
